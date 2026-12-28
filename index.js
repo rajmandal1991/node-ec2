@@ -2,7 +2,8 @@ const http = require('http');
 
 const users = [
     {id:1, name: "Raj Mandal", email: "raj.mandal@example.com"},
-    {id: 2, name: "Chiku", email: "chiku@example.com"}
+    {id: 2, name: "Chiku", email: "chiku@example.com"},
+    {id: 3, name: "Sanjay  ", email: "sanjay@example.com"},
 ];
 
 const server = http.createServer((req, res) =>{
